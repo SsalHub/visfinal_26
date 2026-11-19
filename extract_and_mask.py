@@ -64,6 +64,7 @@ def main() -> None:
     with open(report_path, "a", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
         if new_file:
+            writer.writerow([f"prompt: {args.prompt}"])
             writer.writerow(["name", "n_objects", "best_score", "area_ratio", "status"])
 
         for idx in indices:
