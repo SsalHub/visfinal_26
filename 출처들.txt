@@ -1,0 +1,3 @@
+foundation 모델 : SAM3 ( https://huggingface.co/facebook/sam3 )
+diffusion 모델: Stable Diffusion XL (약칭 SDXL, https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0 )
+SDXL 학습 가이드: https://huggingface.co/spaces/pablodawson/ldm3d-inpainting/blob/6832a6ef2e5dacbd1626f92ed3e4bd3f1fb26382/diffuserslocal/examples/dreambooth/README_sdxl.md
