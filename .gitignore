@@ -313,3 +313,10 @@ $RECYCLE.BIN/
 *.lnk
 
 # End of https://www.toptal.com/developers/gitignore/api/python,windows,pycharm
+# 대용량 데이터/결과물과 외부 소스 (저장소에 포함하지 않음)
+data/
+diffusers/
+outputs/
+runs/
+videos/
+logs/
