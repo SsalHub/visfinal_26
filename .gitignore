@@ -321,3 +321,9 @@ runs/
 videos/
 logs/
 submission/
+
+# 발표·보고서 작업용 문서 (저장소에 포함하지 않음)
+결과보고서_목차.md
+발표*.md
+작업요약_학우용.md
+design_reference/
