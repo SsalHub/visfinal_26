@@ -330,3 +330,6 @@ design_reference/
 .idea/
 claude.md
 cup*
+extract_and_mask_1.py
+make_square_dataset_2.py
+sam3_smoke_test_1.py
