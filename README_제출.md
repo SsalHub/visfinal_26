@@ -30,6 +30,7 @@ sdxl_baseline_test.py            평가 프롬프트 10개 × 시드로 SDXL(+Lo
 plain_test.py                    학습 문장 그대로 생성 (진단용)
 
 [데이터셋]
+videos/clip1.mp4 ~ clip3.mp4     직접 촬영한 원본 영상 3개 (장소: 의자 · 침대 · 소파), 데이터셋 v1 의 출처
 data/v1/frames/                  원본 프레임 60장 (영상 3개 × 20프레임)
 data/v1/masks/                   SAM 3 마스크 60장 (프롬프트 "black plush toy", threshold 0.5)
 data/v1/review/                  프레임·마스크 겹침 이미지 (육안 검수용)
@@ -39,7 +40,7 @@ data/v1_sq2/train_masks/         위 이미지와 같은 변환을 적용한 마
 data/v1_sq2/preprocess_log.csv   전처리 기록 (창 크기, 면적 비율, cut_risk)
 ```
 
-용량 때문에 원본 영상(`videos/`), 학습 결과 가중치(`runs/`), 생성 이미지(`outputs/`)는 포함하지 않았다.
+데이터셋은 외부에서 가져오지 않고 직접 촬영한 영상으로 만들었기 때문에 원본 영상도 함께 넣었다. 용량 때문에 학습 결과 가중치(`runs/`)와 생성 이미지(`outputs/`)는 포함하지 않았다.
 
 ## 실행 환경
 
